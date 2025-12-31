@@ -1,0 +1,5 @@
+{
+  "name": "Nexus Agent - AI Web Scraper",
+  "description": "An autonomous AI agent capable of researching, navigating vague queries, and synthesizing web data using Google Gemini 3.0 and Search Grounding.",
+  "requestFramePermissions": []
+}
